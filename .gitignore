@@ -1,0 +1,14 @@
+# Models
+*.h5
+*.sav
+*.pkl
+
+# Data
+datasets/
+ctscan_images/
+cnn model/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
